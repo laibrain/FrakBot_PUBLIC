@@ -1,27 +1,22 @@
 # FrakBot – öffentliche Informationen
 
-FrakBot ist ein Discord-Bot für Fraktionen und Teams auf Roleplay-Servern. Er unterstützt Dienstzeiten, Dienstnummern, Abmeldungen und Personalverwaltung. Der Bot ist für mehrere Discord-Server ausgelegt; Servereinstellungen und gespeicherte Dienstinformationen werden serverbezogen verwaltet.
+FrakBot ist ein Discord-Bot für Fraktionen und Teams auf Roleplay-Servern. Er unterstützt Dienstzeiten, Dienstnummern, Abmeldungen und Personalverwaltung. Der Bot kann auf mehreren Discord-Servern laufen; die meisten Einstellungen und gespeicherten Dienstinformationen sind serverbezogen.
 
 Dieses Repository enthält ausschließlich öffentliche Informationen und Anleitungen. Es enthält keinen Bot-Quellcode, keine Zugangsdaten, keine Datenbank und keine personenbezogenen Nutzerdaten.
 
-## Dokumente
+## Öffentliche Dokumente
 
 - [Tutorial – einfache Anleitung](TUTORIAL-SIMPLE.md): Bot einrichten, testen und die wichtigsten Funktionen nutzen.
 - [Datenschutzhinweise](PRIVACY_POLICY.md): Datenarten, Zwecke, Speicherung und Zuständigkeiten.
 - [Nutzungsbedingungen](TERMS_OF_USE.md): Regeln für Betreiber und Nutzer des Bots.
 - [Sicherheitsmeldungen](SECURITY.md): privater Meldeweg für Sicherheitsprobleme.
-- [Häufige Fragen](FAQ.md): kurze Antworten zu Betrieb und Funktionen.
+- [Häufige Fragen](FAQ.md): Antworten zu Betrieb und Funktionen.
 
 ## Funktionsübersicht
 
-- Setup-Panel pro Discord-Server für Rollen, Kanäle und Fraktionseinstellungen.
-- Sichtbares Stempeluhr-Panel mit Einstempeln, Ausstempeln und Anzeige der Personen im Dienst.
-- Dienstzeitübersicht, Shiftboard und Wochenberichte.
-- Abmeldungen und RP-Unterstützungs-Pings.
-- Konfigurierbare Dienstnummern und Rollenbereiche. Erweiterte Nummernlimits benötigen eine Freigabe.
-- Beförderung, Degradierung, Verwarnungen, Suspendierungen und Sanktionsübersicht.
+FrakBot bietet ein Setup pro Server, eine Stempeluhr mit Mitgliederliste, Shiftboard und Wochenberichte. Ein separates Abmeldungspanel nimmt Zeiträume im Format `DDMMYYYY` und einen Grund entgegen. RP-Pings nutzen eine im Setup gewählte Zielrolle und eine festgelegte Nutzungsrolle.
 
-Die konkreten Befehle und Rechte können sich mit künftigen Versionen ändern. Die aktuelle Anleitung beschreibt die vorgesehene Nutzung.
+Dienstnummern unterstützen Präfixe und rollenbezogene Nummernbereiche. Erweiterte Limits erfordern eine Freigabe des Bot-Owners. Personalbefehle dokumentieren Beförderung, Degradierung, Verwarnung und Suspendierung; Beförderung und Degradierung wechseln Discord-Rollen.
 
 ## Betreiberangaben
 
