@@ -40,7 +40,7 @@ Mit `/dienstnummern-antrag` gibst du das Präfix und die gewünschte Nummer an, 
 
 Mit `/dienstnummer entfernen` kannst du deine eigene Dienstnummer austragen. Eine Nummer eines anderen Mitglieds darf nur die konfigurierte Adminrolle entfernen; dafür wählst du zusätzlich die Person aus.
 
-Die Standardgrenzen sind zwei Präfixe und 200 Nummern. Anfragen nach erweiterten Grenzen werden im Nummern-Embed über **Ownerfreigaben** vom Bot-Owner bearbeitet. Es gibt dafür keinen Slash-Befehl.
+Die Standardgrenzen sind zwei Präfixe und 200 Nummern.
 
 ## 8. Weitere Befehle testen
 

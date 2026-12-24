@@ -16,7 +16,7 @@ Dieses Repository enthält ausschließlich öffentliche Informationen und Anleit
 
 FrakBot bietet ein Setup pro Server, eine Stempeluhr mit Mitgliederliste, Shiftboard und Wochenberichte. Ein separates Abmeldungspanel nimmt Zeiträume im Format `DDMMYYYY` und einen Grund entgegen. RP-Pings nutzen eine im Setup gewählte Zielrolle und eine festgelegte Nutzungsrolle.
 
-Dienstnummern werden pro konfiguriertem Rollenbereich als eigenes Embed angezeigt. Mit `/dienstnummern-antrag` können Mitglieder eine freie, für ihre Rolle zulässige Nummer direkt eintragen. `/dienstnummer entfernen` ermöglicht das Austragen der eigenen Nummer; die Adminrolle darf auch Nummern anderer Mitglieder entfernen. Erweiterte Nummernlimits werden über eine Ownerfreigabe-Schaltfläche im Embed bearbeitet, nicht über einen Slash-Befehl.
+Dienstnummern werden pro konfiguriertem Rollenbereich als eigenes Embed angezeigt. Mit `/dienstnummern-antrag` können Mitglieder eine freie, für ihre Rolle zulässige Nummer direkt eintragen. `/dienstnummer entfernen` ermöglicht das Austragen der eigenen Nummer; die Adminrolle darf auch Nummern anderer Mitglieder entfernen. Größere Nummernlimits werden über die Nummernverwaltung bearbeitet.
 
 Personalbefehle dokumentieren Beförderung, Degradierung, Verwarnung und Suspendierung; Beförderung und Degradierung wechseln Discord-Rollen.
 
