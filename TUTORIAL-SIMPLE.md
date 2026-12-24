@@ -16,7 +16,7 @@ Der Betreiber öffnet die Bot-Anwendung im Discord Developer Portal und aktivier
 
 Der Serverinhaber führt `/setup` aus. Nur der Serverinhaber kann das Setup-Panel öffnen und Änderungen daran speichern. Wähle dort die Adminrolle, Im-Dienst-Rolle, Abmeldungsrolle und den Schicht-/Dienstnummernkanal. Die Konfiguration gilt nur für diesen Server.
 
-Unter **Dienstnummern konfigurieren** lassen sich Präfixe und Ziffernformat setzen. **Rangbereiche** weist Nummernspannen bestimmten Rollen zu. Die Bot-Präsenz ist nicht mehr über das Setup-Panel einstellbar.
+Öffne **Dienstnummern verwalten**, um Präfixe und Ziffernformat zu konfigurieren, Rollenbereiche festzulegen und die Nummern-Embeds zu veröffentlichen. Pro Rangbereich erscheint ein Embed mit allen Nummern, freien Plätzen und aktuellen Inhabern.
 
 ## 4. Stempeluhr-Panel anlegen
 
@@ -34,25 +34,26 @@ Ein Mitglied klickt auf **Abmeldung eintragen** und gibt Von, Bis und Grund ein.
 
 Wähle im Setup **RP-Ping einrichten**. Setze eine Zielrolle, die beim Ping erwähnt wird, und eine Nutzungsrolle, deren Mitglieder `/rpping` verwenden dürfen. Danach kann ein berechtigtes Mitglied den Befehl mit einer kurzen Beschreibung ausführen.
 
-## 7. Befehle testen
+## 7. Dienstnummer beantragen oder austragen
+
+Mit `/dienstnummern-antrag` gibst du das Präfix und die gewünschte Nummer an, zum Beispiel `FW-` und `1` für `FW-01`. Die Nummer wird sofort eingetragen, sofern sie frei ist und dein Mitgliedskonto zur Rolle des Nummernbereichs gehört. Eine fremde, bereits vergebene oder nicht für deine Rolle freigegebene Nummer wird abgelehnt. Das zugehörige Bereichs-Embed aktualisiert sich automatisch.
+
+Mit `/dienstnummer entfernen` kannst du deine eigene Dienstnummer austragen. Eine Nummer eines anderen Mitglieds darf nur die konfigurierte Adminrolle entfernen; dafür wählst du zusätzlich die Person aus.
+
+Die Standardgrenzen sind zwei Präfixe und 200 Nummern. Anfragen nach erweiterten Grenzen werden im Nummern-Embed über **Ownerfreigaben** vom Bot-Owner bearbeitet. Es gibt dafür keinen Slash-Befehl.
+
+## 8. Weitere Befehle testen
 
 - `/clockin` und `/clockout`: Dienst manuell starten und beenden.
 - `/shiftboard` und `/dienstzeiten`: Schichtübersicht und persönliche Dienstzeit ansehen.
 - `/wochenbericht`: Wochenübersicht erstellen. Nur Adminrolle oder Serverinhaber.
 - `/abmelden` und `/abmeldung_beenden`: Abmeldung als Slash-Befehl eintragen oder beenden.
 - `/rpping`: RP-Unterstützung anfragen. Nutzt die im Setup gewählte Rollenberechtigung.
-- `/dienstnummer`: Dienstnummer beantragen oder anzeigen.
 - `/befoerderung` und `/degradierung`: Discord-Rolle auswählen, bisherige Rolle entfernen und neue Rolle vergeben. Signaturen wählst du als Mitglieder aus.
 - `/verwarnung` und `/suspendierung`: Sanktion eintragen. Bei einer Suspendierung sind Grund Pflicht und Dauer optional. Eine Rolle kann optional gesetzt werden.
 - `/sanktionsuebersicht` und `/sanktion entfernen`: Verwarnungen ansehen und Sanktionen aufheben.
 
 Wochenbericht und Personal-/Sanktionsbefehle stehen nur der festgelegten Adminrolle und dem Serverinhaber offen. Teste Personalbefehle zuerst mit Testrollen und Testmitgliedern.
-
-## 8. Dienstnummern und erweiterte Limits
-
-Die Standardgrenzen sind zwei Präfixe und 200 Nummern. Bei Bedarf konfiguriert der Serverinhaber unter **Rangbereiche** etwa `FW-` von 0 bis 15 für eine Führungsrolle und 16 bis 75 für eine weitere Rolle. Nummernspannen desselben Präfixes dürfen sich nicht überschneiden.
-
-Wird ein größeres Limit beantragt, kann der Bot-Owner offene Anfragen mit `/ownerfreigaben` prüfen. Diese Freigabe befindet sich nicht im Setup-Panel.
 
 ## Wenn etwas nicht funktioniert
 
