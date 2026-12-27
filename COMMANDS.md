@@ -54,7 +54,7 @@ Diese Befehle sind für die konfigurierte Adminrolle und den Serverinhaber vorge
 
 ## Economy-Befehle
 
-Die Economy wird pro Server mit `/economy` aktiviert und eingerichtet. Präfixbefehle benötigen den **Message Content Intent** im Discord Developer Portal. Der jeweilige Server muss die Economy aktiviert haben. Geldbeträge bei `e.money` werden als ganze Zahlen angegeben; positive Beträge schreiben gut, negative ziehen Geld ab. Das System verhindert negative Kontostände.
+Die Economy wird pro Server mit `/economy` aktiviert und eingerichtet. Präfixbefehle benötigen den **Message Content Intent** im Discord Developer Portal. Der jeweilige Server muss die Economy aktiviert haben. Geldbeträge bei `e.money` werden als ganze Zahlen angegeben; positive Beträge schreiben gut, negative ziehen Geld ab. Das System verhindert negative Kontostände. Angezeigte Geldbeträge, Gehälter und Auftragsbelohnungen werden mit `€` ausgewiesen.
 
 | Befehl | Zweck |
 |---|---|
