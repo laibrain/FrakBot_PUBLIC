@@ -6,6 +6,7 @@ Dieses Repository enthält ausschließlich öffentliche Informationen und Anleit
 
 ## Öffentliche Dokumente
 
+- [Befehlsübersicht](COMMANDS.md): verfügbare Slash- und Economy-Präfixbefehle.
 - [Tutorial – einfache Anleitung](TUTORIAL-SIMPLE.md): Bot einrichten, testen und die wichtigsten Funktionen nutzen.
 - [Datenschutzhinweise](PRIVACY_POLICY.md): Datenarten, Zwecke, Speicherung und Zuständigkeiten.
 - [Nutzungsbedingungen](TERMS_OF_USE.md): Regeln für Betreiber und Nutzer des Bots.
@@ -15,6 +16,8 @@ Dieses Repository enthält ausschließlich öffentliche Informationen und Anleit
 ## Funktionsübersicht
 
 FrakBot bietet ein Setup pro Server, eine Stempeluhr mit Mitgliederliste, Shiftboard und Wochenberichte. Ein separates Abmeldungspanel nimmt Zeiträume im Format `DDMMYYYY` und einen Grund entgegen. RP-Pings nutzen eine im Setup gewählte Zielrolle und eine festgelegte Nutzungsrolle.
+
+Eine vollständige Auflistung der verfügbaren Befehle einschließlich Economy findest du in der [Befehlsübersicht](COMMANDS.md).
 
 Dienstnummern werden pro konfiguriertem Rollenbereich als eigenes Embed angezeigt. Mit `/dienstnummern-antrag` können Mitglieder eine freie, für ihre Rolle zulässige Nummer direkt eintragen. `/dienstnummer entfernen` ermöglicht das Austragen der eigenen Nummer; die Adminrolle darf auch Nummern anderer Mitglieder entfernen. Größere Nummernlimits werden über die Nummernverwaltung bearbeitet.
 

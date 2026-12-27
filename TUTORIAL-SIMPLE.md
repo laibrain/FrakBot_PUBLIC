@@ -10,7 +10,7 @@ Verschiebe die Botrolle in der Rollenliste über die Rollen, die FrakBot verwalt
 
 ## 2. Servermitglieder-Intent aktivieren
 
-Der Betreiber öffnet die Bot-Anwendung im Discord Developer Portal und aktiviert unter **Bot** den privilegierten **Server Members Intent**. Das ermöglicht die Anzeige von Mitgliedern mit der Im-Dienst-Rolle im Stempeluhr-Panel. Danach muss der Betreiber den Bot neu starten.
+Der Betreiber öffnet die Bot-Anwendung im Discord Developer Portal und aktiviert unter **Bot** den privilegierten **Server Members Intent**. Das ermöglicht die Anzeige von Mitgliedern mit der Im-Dienst-Rolle im Stempeluhr-Panel. Für Economy-Präfixbefehle muss zusätzlich **Message Content Intent** aktiviert sein. Danach muss der Betreiber den Bot neu starten.
 
 ## 3. Server einrichten
 
@@ -46,14 +46,20 @@ Die Standardgrenzen sind zwei Präfixe und 200 Nummern.
 
 - `/clockin` und `/clockout`: Dienst manuell starten und beenden.
 - `/shiftboard` und `/dienstzeiten`: Schichtübersicht und persönliche Dienstzeit ansehen.
-- `/wochenbericht`: Wochenübersicht erstellen. Nur Adminrolle oder Serverinhaber.
+- `/leaderboard`: Dienstzeiten nach Allzeit, aktueller Woche oder eigenem Datumsbereich sortieren.
 - `/abmelden` und `/abmeldung_beenden`: Abmeldung als Slash-Befehl eintragen oder beenden.
 - `/rpping`: RP-Unterstützung anfragen. Nutzt die im Setup gewählte Rollenberechtigung.
 - `/befoerderung` und `/degradierung`: Discord-Rolle auswählen, bisherige Rolle entfernen und neue Rolle vergeben. Signaturen wählst du als Mitglieder aus.
 - `/verwarnung` und `/suspendierung`: Sanktion eintragen. Bei einer Suspendierung sind Grund Pflicht und Dauer optional. Eine Rolle kann optional gesetzt werden.
 - `/sanktionsuebersicht` und `/sanktion entfernen`: Verwarnungen ansehen und Sanktionen aufheben.
 
-Wochenbericht und Personal-/Sanktionsbefehle stehen nur der festgelegten Adminrolle und dem Serverinhaber offen. Teste Personalbefehle zuerst mit Testrollen und Testmitgliedern.
+Personal-/Sanktionsbefehle stehen nur der festgelegten Adminrolle und dem Serverinhaber offen. Teste Personalbefehle zuerst mit Testrollen und Testmitgliedern.
+
+## 9. Economy verwenden
+
+Der Serverinhaber richtet die Economy mit `/economy` ein und aktiviert sie. Stundenlöhne können als Standard, pro Rolle oder individuell festgelegt werden. Eine abgeschlossene Dienstzeit schreibt die anteilige Vergütung automatisch gut.
+
+Mit `e.bal` prüfst du deinen Kontostand; `e.bal @Person` zeigt den Kontostand einer anderen Person. `e.lb` zeigt das Leaderboard. Admins können mit `e.money spieler ID +100` Geld hinzufügen oder mit `e.money rolle ID -25` Geld von einem Rollen-Konto abziehen. Alternativ funktionieren Erwähnungen wie `e.money @Person +100` und `e.money @Rolle -25`. Eine reine numerische ID wird als Spieler-ID behandelt. Weitere Präfixbefehle sind in der [Befehlsübersicht](COMMANDS.md) dokumentiert.
 
 ## Wenn etwas nicht funktioniert
 
