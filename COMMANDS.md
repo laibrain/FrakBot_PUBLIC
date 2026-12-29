@@ -64,7 +64,7 @@ Die Economy wird pro Server mit `/economy` aktiviert und eingerichtet. Präfixbe
 | `e.money rolle ID +/-BETRAG` | Ändert das Rollen-Konto, zum Beispiel `e.money rolle ROLLEN-ID -25`. Nur Admins. |
 | `e.money @Person +/-BETRAG` | Alternative Kurzform für ein Spielerkonto. Eine Erwähnung oder eine reine numerische ID ist möglich; eine reine ID wird als Spieler behandelt. Nur Admins. |
 | `e.money @Rolle +/-BETRAG` | Alternative Kurzform für ein Rollen-Konto. Nur Admins. |
-| `e.auftrag BELOHNUNG BESCHREIBUNG` | Veröffentlicht einen Auftrag mit Belohnung; ein Bild kann als Nachrichtenanhang beigefügt werden. Admins erstellen und schließen Aufträge ab. Teilnehmende erhalten beim Abschluss jeweils die volle Belohnung. |
+| `e.auftrag BELOHNUNG BESCHREIBUNG` | Veröffentlicht einen Auftrag mit Belohnung; ein Bild kann als Nachrichtenanhang beigefügt werden. Die Eingabenachricht wird nach Möglichkeit gelöscht; die Auftragsnachricht bleibt bis zum Abschluss bestehen und wird dann entfernt. Admins erstellen und schließen Aufträge ab. Teilnehmende erhalten beim Abschluss jeweils die volle Belohnung. |
 | `e.gehaltanpassen @Person` | Öffnet die Lohnverwaltung für eine Person; eine ID kann ebenfalls verwendet werden. Nur Admins. |
 | `e.gehaltsrolle ROLLEN-ID STUNDENLOHN` | Legt den Stundenlohn einer Rolle fest. Alias: `e.gehaltrolle`. Dezimalwerte wie `14.5` sind möglich. Nur Admins. |
 | `e.gehaltsübersicht` | Zeigt konfigurierte Rollen- und individuelle Stundenlöhne. Nur Admins. |
